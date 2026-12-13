@@ -1,1 +1,1 @@
-loadstring(game:HttpGet("https://flowauth.net/v1/loaders/7127262d4b6b41eb2262d06ab94b3432.lua"))()
+loadstring(game:HttpGet("https://robloxscriptbest.com/script/getkey.php?hwid=d68879c08e52f78ab6358a201bf7507fa7659ba0bd23e79bddbbd62e62cdcc93&script=mainbloxfruits"))()
