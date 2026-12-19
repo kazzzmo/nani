@@ -1,1 +1,1 @@
-loadstring(game:HttpGet("https://robloxscriptbest.com/script/loader.php?script=skinmod"))()
+loadstring(game:HttpGet("https://raw.githubusercontent.com/kazzzmo/99night/refs/heads/main/skin.lua"))()
